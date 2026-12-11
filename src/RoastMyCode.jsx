@@ -308,7 +308,7 @@ export default function RoastMyCode() {
 
           <footer className="rmc-footer">
             <p>Built with 🔥 and zero sympathy &nbsp;·&nbsp; <a href="https://github.com/mdnazishpatel">GitHub</a></p>
-            <p>Built to roast by <a href="#">Sikandar</a> &nbsp;·&nbsp; just for fun 🔥</p>
+            <p>Built to roast by <a href="#">Nazish Ali</a> &nbsp;·&nbsp; just for fun 🔥</p>
           </footer>
         </div>
       </div>
